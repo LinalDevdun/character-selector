@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Character Selector</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Character Selector</h1>
+    <p>Select a name to display the photo.</p>
+
+    <div class="card">
+      <label for="characterSelect">Choose a character:</label>
+
+      <select id="characterSelect">
+        <option value="" selected disabled>-- Select --</option>
+        <option value="garfield">Garfield</option>
+        <option value="odie">Odie</option>
+        <option value="nermal">Nermal</option>
+        <option value="pookie">Pookie</option>
+        <option value="john">John</option>
+      </select>
+
+      <div class="preview">
+        <img id="characterImage" src="" alt="Character will appear here" />
+        <p id="characterName">No character selected</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
